@@ -46,6 +46,8 @@
 
 **《山西·一镜到底》**全长 **55.1 秒，2560 × 1088，48 fps**。正片串起平遥古城、太原南中环桥、悬空寺、应县木塔、五台山白塔与山河景观，片尾题字为「山河藏千年，烟火在眼前」。场景用 Blender 和 Unreal Engine 制作，地标与地形经过艺术化重构。
 
+**观看成片：** [《山西·一镜到底》最终高清版（MP4，约 160 MB）](https://github.com/zjy1213-m/keep-going/releases/download/shanxi-one-take-v1.0/shanxi-one-take-v1.0.mp4)
+
 交付前完成全片解码，抽查了模拟界面文字、灯笼纹理、桥拱和古建的原尺寸画面，并核对了转场与正片码流。
 
 配乐为 ZsFlovexl 的《Keep Silent (保持沉默)》，公开使用授权尚未核实。地形参考 Mapzen Terrain Tiles（USGS／NOAA），晚霞取自 Poly Haven 的全景天空素材。 [曲目](https://music.163.com/song?id=3331402896) · [地形来源](https://registry.opendata.aws/terrain-tiles/) · [天空来源](https://polyhaven.com/a/the_sky_is_on_fire)
